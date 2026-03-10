@@ -1,0 +1,11 @@
+flask
+scikit-learn
+tensorflow
+numpy
+statsmodels
+transformers
+xgboost
+lightgbm
+catboost
+gym
+opencv-python
